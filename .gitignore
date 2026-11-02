@@ -1,0 +1,24 @@
+# Archive files (raw exports/downloads)
+*.zip
+*.tar.gz
+*.tgz
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+
+# Environments & virtualenvs
+.env
+.venv/
+venv/
+ENV/
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
