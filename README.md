@@ -6,11 +6,6 @@
 [![Base Model](https://img.shields.io/badge/Base%20Model-Qwen2.5--Coder--7B--Instruct-blueviolet)](https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct)
 [![Benchmark](https://img.shields.io/badge/Benchmark-Spider%201.0-green.svg)](https://yale-lily.github.io/spider)
 
-> **M.Tech Project Report & Implementation**  
-> **Authors:** Adithya Ramesh Shenoy & Uzair Afnan Farooq Shaikh  
-> **Mentors:** Prof. Mansi Kulkarni & Prof. Anushree Rewale  
-> **Department:** Computer Engineering and Information Technology, Veermata Jijabai Technological Institute (VJTI), Mumbai
-
 ---
 
 ## 📌 Overview
